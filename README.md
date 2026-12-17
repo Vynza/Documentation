@@ -1,6 +1,6 @@
-# Documentation
-VYNZA Technical Documentation &amp; API Reference
-# 📚 VYNZA Documentation
+# VYNZA Documentation
+
+[Kontrak API](ARCHITECTURE.md) | [Status fase 0-4 dan hasil uji](PHASES-0-4.md)
 
 **Official technical documentation and developer resources for VYNZA.**
 
