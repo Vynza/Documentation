@@ -1,6 +1,6 @@
 # VYNZA Documentation
 
-[Kontrak API](ARCHITECTURE.md) | [Status fase 0-4 dan hasil uji](PHASES-0-4.md)
+[Kontrak API](ARCHITECTURE.md) | [Status fase 0-4 dan hasil uji](PHASES-0-4.md) | [QA dan rilis fase 12](PHASE-12.md)
 
 **Official technical documentation and developer resources for VYNZA.**
 
